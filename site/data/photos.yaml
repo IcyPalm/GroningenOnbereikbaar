@@ -187,3 +187,12 @@ zuidhorn:
   licurl: "https://creativecommons.org/licenses/by-sa/4.0/deed.nl"
   file: "https://commons.wikimedia.org/wiki/File:Station_Zuidhorn_(2024)-2.jpg"
   title: "Station Zuidhorn (2024)-2.jpg"
+zuidhornbrug:
+  src: "/img/foto/zuidhornbrug.webp"
+  w: 900
+  h: 597
+  author: "Erik Swierstra"
+  lic: "CC BY-SA 4.0"
+  licurl: "https://creativecommons.org/licenses/by-sa/4.0/deed.nl"
+  file: "https://commons.wikimedia.org/wiki/File:Hefbrug_te_Zuidhorn.jpg"
+  title: "Hefbrug te Zuidhorn.jpg"
